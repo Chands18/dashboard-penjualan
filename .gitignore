@@ -1,0 +1,9 @@
+# Kunci dan rahasia
+*.ionapi
+.env*
+
+# Struktur Data Lake dan hasil ekspor (target, omzet, piutang)
+*.csv
+
+__pycache__/
+.DS_Store
